@@ -58,6 +58,7 @@ const calls = [];
 let on = false;
 page.on('response', async r => { const u = r.url(); if (!on || !u.includes('/api/')) return; let b = 0; try { b = (await r.buffer()).length; } catch { } calls.push({ p: u.replace(BASE, '').split('?')[0], s: r.status(), b }); });
 const measureOpen = async () => {
+  on = true;
   const t0 = Date.now();
   await page.goto(BASE + '/', { waitUntil: 'domcontentloaded' });
   let first = null, settled = null, cash = null;
