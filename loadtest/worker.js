@@ -7177,7 +7177,7 @@ async function gzipJSON(req, res) {
 // (Dec 12) أي كتابة ناجحة بترفع عدّاد التغييرات، والتطبيق بيسأل عليه بدل ما يسحب المحل كله.
 const handlerWithRev = {
     fetch: async (req, env) => {
-        const res = await handler.fetch(req, env);
+        const res = await handlerCore.fetch(req, env);
         try {
             const m = req.method;
             const pth = new URL(req.url).pathname;
