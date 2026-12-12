@@ -21,16 +21,13 @@ jobs:
         env:
           PERSIST: ${{ github.workspace }}\loadtest\data
         run: node boot.mjs
-      - name: ensure owner account
-        working-directory: loadtest
-        env:
-          PERSIST: ${{ github.workspace }}\loadtest\data
-        run: node makeowner.mjs
       - name: seed 100k invoices
         working-directory: loadtest
         shell: pwsh
         run: |
-          $db = (Get-ChildItem -Recurse -Filter *.sqlite .\data | Where-Object { $_.Name -notlike 'metadata*' } | Select-Object -First 1).FullName
+          $db = (Get-Content .\dbpath.txt).Trim()
+          Write-Host "db=$db"
+          if (-not (Test-Path $db)) { throw "db file not found: $db" }
           python seed.py $db 4000 20000 1000 100000 24
       - name: measure
         working-directory: loadtest
