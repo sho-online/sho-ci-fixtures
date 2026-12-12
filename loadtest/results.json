@@ -1,48 +1,48 @@
 {
- "when": "2026-12-12T20:46:23.588Z",
+ "when": "2026-12-12T20:52:05.856Z",
  "platform": "win32",
  "node": "v22.23.5",
  "db_bytes": 37019648,
  "server": {
   "bootstrap_cold": {
-   "ms": 1462,
+   "ms": 1090,
    "status": 200,
    "bytes": 6946870
   },
   "bootstrap_warm": {
-   "ms": 1249,
+   "ms": 941,
    "status": 200,
    "bytes": 6946870
   },
   "screen_nums_cold": {
-   "ms": 4053,
+   "ms": 2967,
    "status": 200,
-   "bytes": 914603
+   "bytes": 405
   },
   "screen_nums_warm": {
-   "ms": 43,
+   "ms": 10,
    "status": 200,
-   "bytes": 914603
+   "bytes": 405
   },
   "report_sql": {
-   "ms": 219,
+   "ms": 185,
    "status": 200,
    "bytes": 1604634
   },
   "sale": {
-   "ms": 107,
+   "ms": 94,
    "status": 200,
    "bytes": 40
   },
   "screen_nums_after_sale": {
-   "ms": 4183,
+   "ms": 3077,
    "status": 200,
-   "bytes": 914603
+   "bytes": 405
   }
  },
  "browser_cold_open": {
-  "first_number_ms": 6289,
-  "settled_ms": 6289,
+  "first_number_ms": 4625,
+  "settled_ms": 4625,
   "cash_tile": "رصيد الخزنة 344,703,741.55 ج.م محفظة فودافون 114,008,355"
  },
  "browser_calls_cold": [
@@ -57,14 +57,9 @@
    "b": 10945
   },
   {
-   "p": "/api/sync",
-   "s": 200,
-   "b": 60
-  },
-  {
    "p": "/api/report-sql",
    "s": 200,
-   "b": 480879
+   "b": 483238
   },
   {
    "p": "/api/report-sql",
@@ -77,32 +72,32 @@
    "b": 7375541
   },
   {
-   "p": "/api/rev",
+   "p": "/api/sync",
    "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/screen-nums",
-   "s": 200,
-   "b": 986498
+   "b": 60
   }
  ],
  "browser_warm_open": {
-  "first_number_ms": 1954,
-  "settled_ms": 1954,
+  "first_number_ms": 1498,
+  "settled_ms": 1498,
   "cash_tile": "رصيد الخزنة 344,703,741.55 ج.م محفظة فودافون 114,008,355"
  },
  "browser_calls_warm": [
+  {
+   "p": "/api/screen-nums",
+   "s": 200,
+   "b": 396
+  },
+  {
+   "p": "/api/rev",
+   "s": 200,
+   "b": 0
+  },
+  {
+   "p": "/api/rev",
+   "s": 200,
+   "b": 0
+  },
   {
    "p": "/api/bootstrap",
    "s": 200,
@@ -116,7 +111,7 @@
   {
    "p": "/api/report-sql",
    "s": 200,
-   "b": 480879
+   "b": 483238
   },
   {
    "p": "/api/report-sql",
@@ -129,19 +124,19 @@
    "b": 7375541
   },
   {
-   "p": "/api/sync",
-   "s": 200,
-   "b": 60
-  },
-  {
    "p": "/api/screen-nums",
    "s": 200,
-   "b": 986498
+   "b": 396
   }
  ],
  "sale_to_screen_refresh_ms": null,
  "browser_calls_after_sale": [
   {
+   "p": "/api/sync",
+   "s": 200,
+   "b": 403
+  },
+  {
    "p": "/api/rev",
    "s": 200,
    "b": 33
@@ -329,12 +324,17 @@
   {
    "p": "/api/sync",
    "s": 200,
-   "b": 1381
+   "b": 60
+  },
+  {
+   "p": "/api/rev",
+   "s": 200,
+   "b": 33
   }
  ],
  "report_screen": {
   "clicked": true,
-  "ready_ms": 1584,
+  "ready_ms": 1341,
   "text_head": "حسابات ومبيعات المحل SHO load متصل 36 خروج 9+ 1 التقارير Shosho التقارير من ١٢ ديسمبر ٢٠٢٦ إلى ١٢ ديسمبر ٢٠٢٦ النهارده ٧ أيام الشهر مخصص المبيعات 5 تقرير كل المبيعات مبيعات منتج مبيعات عميل تقرير المبيعات مبيعات الموظفين المشتريات والمخزن 8 تقرير كل المشتريات مشتريات منتج مشتريات مورد تقرير المنتجات تقرير المشتريات حركة المنتجات إجمالي المخزن تقرير التالف الأرباح والمصروفات 8 تقرير الأرباح والخسار"
  }
 }
