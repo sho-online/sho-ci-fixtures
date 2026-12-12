@@ -21,6 +21,11 @@ jobs:
         env:
           PERSIST: ${{ github.workspace }}\loadtest\data
         run: node boot.mjs
+      - name: ensure owner account
+        working-directory: loadtest
+        env:
+          PERSIST: ${{ github.workspace }}\loadtest\data
+        run: node makeowner.mjs
       - name: seed 100k invoices
         working-directory: loadtest
         shell: pwsh
