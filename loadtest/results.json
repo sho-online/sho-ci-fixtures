@@ -1,49 +1,49 @@
 {
- "when": "2026-12-12T19:39:32.577Z",
+ "when": "2026-12-12T20:37:35.284Z",
  "platform": "win32",
  "node": "v22.23.5",
  "db_bytes": 37019648,
  "server": {
   "bootstrap_cold": {
-   "ms": 1477,
+   "ms": 1971,
    "status": 200,
-   "bytes": 7174870
+   "bytes": 6946870
   },
   "bootstrap_warm": {
-   "ms": 1251,
+   "ms": 1658,
    "status": 200,
-   "bytes": 7174870
+   "bytes": 6946870
   },
   "screen_nums_cold": {
-   "ms": 4027,
+   "ms": 5582,
    "status": 200,
    "bytes": 914603
   },
   "screen_nums_warm": {
-   "ms": 42,
+   "ms": 57,
    "status": 200,
    "bytes": 914603
   },
   "report_sql": {
-   "ms": 229,
+   "ms": 297,
    "status": 200,
    "bytes": 1604634
   },
   "sale": {
-   "ms": 111,
+   "ms": 145,
    "status": 200,
    "bytes": 40
   },
   "screen_nums_after_sale": {
-   "ms": 4501,
+   "ms": 5392,
    "status": 200,
    "bytes": 914603
   }
  },
  "browser_cold_open": {
-  "first_number_ms": 6574,
-  "settled_ms": 6574,
-  "cash_tile": "رصيد الخزنة 344,698,281.20 ج.م محفظة فودافون 114,013,815"
+  "first_number_ms": 8640,
+  "settled_ms": 8640,
+  "cash_tile": "رصيد الخزنة 344,703,741.55 ج.م محفظة فودافون 114,008,355"
  },
  "browser_calls_cold": [
   {
@@ -62,19 +62,24 @@
    "b": 60
   },
   {
-   "p": "/api/report-sql",
+   "p": "/api/rev",
    "s": 200,
-   "b": 457471
+   "b": 33
   },
   {
    "p": "/api/report-sql",
    "s": 200,
-   "b": 1559118
+   "b": 477999
+  },
+  {
+   "p": "/api/report-sql",
+   "s": 200,
+   "b": 1559851
   },
   {
    "p": "/api/bootstrap",
    "s": 200,
-   "b": 7603552
+   "b": 7375541
   },
   {
    "p": "/api/rev",
@@ -82,9 +87,9 @@
    "b": 33
   },
   {
-   "p": "/api/rev",
+   "p": "/api/games/poll",
    "s": 200,
-   "b": 33
+   "b": 37
   },
   {
    "p": "/api/rev",
@@ -95,12 +100,17 @@
    "p": "/api/screen-nums",
    "s": 200,
    "b": 986498
+  },
+  {
+   "p": "/api/rev",
+   "s": 200,
+   "b": 33
   }
  ],
  "browser_warm_open": {
-  "first_number_ms": 1945,
-  "settled_ms": 1945,
-  "cash_tile": "رصيد الخزنة 344,698,281.20 ج.م محفظة فودافون 114,013,815"
+  "first_number_ms": 2582,
+  "settled_ms": 2582,
+  "cash_tile": "رصيد الخزنة 344,703,741.55 ج.م محفظة فودافون 114,008,355"
  },
  "browser_calls_warm": [
   {
@@ -114,24 +124,29 @@
    "b": 10945
   },
   {
-   "p": "/api/report-sql",
+   "p": "/api/sync",
    "s": 200,
-   "b": 457471
+   "b": 60
   },
   {
    "p": "/api/report-sql",
    "s": 200,
-   "b": 1559118
+   "b": 477999
+  },
+  {
+   "p": "/api/report-sql",
+   "s": 200,
+   "b": 1559851
   },
   {
    "p": "/api/bootstrap",
    "s": 200,
-   "b": 7603552
+   "b": 7375541
   },
   {
-   "p": "/api/sync",
+   "p": "/api/rev",
    "s": 200,
-   "b": 60
+   "b": 33
   },
   {
    "p": "/api/screen-nums",
@@ -139,188 +154,8 @@
    "b": 986498
   }
  ],
- "sale_to_screen_refresh_ms": null,
+ "sale_to_screen_refresh_ms": 7221,
  "browser_calls_after_sale": [
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/games/poll",
-   "s": 200,
-   "b": 37
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/games/poll",
-   "s": 200,
-   "b": 37
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/games/poll",
-   "s": 200,
-   "b": 37
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/games/poll",
-   "s": 200,
-   "b": 37
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/games/poll",
-   "s": 200,
-   "b": 37
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/games/poll",
-   "s": 200,
-   "b": 37
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
-  {
-   "p": "/api/games/poll",
-   "s": 200,
-   "b": 37
-  },
-  {
-   "p": "/api/rev",
-   "s": 200,
-   "b": 33
-  },
   {
    "p": "/api/rev",
    "s": 200,
@@ -330,6 +165,31 @@
    "p": "/api/sync",
    "s": 200,
    "b": 1381
+  },
+  {
+   "p": "/api/rev",
+   "s": 200,
+   "b": 33
+  },
+  {
+   "p": "/api/games/poll",
+   "s": 200,
+   "b": 37
+  },
+  {
+   "p": "/api/rev",
+   "s": 200,
+   "b": 33
+  },
+  {
+   "p": "/api/screen-nums",
+   "s": 200,
+   "b": 986498
+  },
+  {
+   "p": "/api/report-sql",
+   "s": 200,
+   "b": 1559858
   }
  ],
  "report_screen": {
