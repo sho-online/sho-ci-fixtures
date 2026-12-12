@@ -18,7 +18,8 @@ jobs:
         run: npm init -y; npm i miniflare@^4.20260730.0 puppeteer --no-audit --no-fund
       - name: create database
         working-directory: loadtest
-        env: { PERSIST: ${{ github.workspace }}\loadtest\data }
+        env:
+          PERSIST: ${{ github.workspace }}\loadtest\data
         run: node boot.mjs
       - name: seed 100k invoices
         working-directory: loadtest
@@ -28,7 +29,8 @@ jobs:
           python seed.py $db 4000 20000 1000 100000 24
       - name: measure
         working-directory: loadtest
-        env: { PERSIST: ${{ github.workspace }}\loadtest\data }
+        env:
+          PERSIST: ${{ github.workspace }}\loadtest\data
         run: node run.mjs
       - name: publish results
         shell: pwsh
