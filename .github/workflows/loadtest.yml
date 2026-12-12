@@ -1,0 +1,42 @@
+name: sho-loadtest
+on:
+  workflow_dispatch:
+  push:
+    paths: ['loadtest/**']
+permissions:
+  contents: write
+jobs:
+  loadtest:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: deps
+        working-directory: loadtest
+        run: npm init -y; npm i miniflare@^4.20260730.0 puppeteer --no-audit --no-fund
+      - name: create database
+        working-directory: loadtest
+        env: { PERSIST: ${{ github.workspace }}\loadtest\data }
+        run: node boot.mjs
+      - name: seed 100k invoices
+        working-directory: loadtest
+        shell: pwsh
+        run: |
+          $db = (Get-ChildItem -Recurse -Filter *.sqlite .\data | Where-Object { $_.Name -notlike 'metadata*' } | Select-Object -First 1).FullName
+          python seed.py $db 4000 20000 1000 100000 24
+      - name: measure
+        working-directory: loadtest
+        env: { PERSIST: ${{ github.workspace }}\loadtest\data }
+        run: node run.mjs
+      - name: publish results
+        shell: pwsh
+        run: |
+          git config user.name loadtest
+          git config user.email loadtest@example.invalid
+          git add loadtest/results.json
+          git commit -m "loadtest results ${{ github.run_id }}"
+          git push
+      - uses: actions/upload-artifact@v4
+        with: { name: results, path: loadtest/results.json }
